@@ -1,0 +1,31 @@
+# Local runtime SQLite databases
+database/*.sqlite
+database/*.sqlite-journal
+database/*.sqlite-wal
+database/*.db
+
+# User-uploaded product photos (keep upload folder rules)
+public/uploads/*
+!public/uploads/.htaccess
+!public/uploads/.gitkeep
+
+# Local environment & config overrides
+.env
+.env.*
+config/config.local.php
+
+# Logs & temporary files
+*.log
+tmp/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Optional package managers
+vendor/
+node_modules/
